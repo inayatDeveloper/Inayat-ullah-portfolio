@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/react";
 import Navbar from "@/components/navBar";
 import Footer from "@/components/footer";
 import "./globals.css";
@@ -32,15 +33,12 @@ export default function RootLayout({
     >
       <body className="min-h-screen flex flex-col">
         <div className="flex-1 bg-gradient-to-br from-gray-900 via-slate-900 to-gray-800 text-white">
-
           <Navbar />
-
           <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
             {children}
           </main>
-
           <Footer />
-
+          <Analytics />
         </div>
       </body>
     </html>

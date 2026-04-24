@@ -19,8 +19,7 @@ I focus on:
 
 ## 🌐 Live Portfolio
 
-👉 https://inayat-portfolio.vercel.app  
-_(Replace with your final domain if custom domain is added)_
+👉 https://inayat-portfolio.vercel.app
 
 ---
 
@@ -39,6 +38,7 @@ _(Replace with your final domain if custom domain is added)_
 
 - Redux Toolkit
 - React Query
+- React Coil
 
 ### Backend
 
@@ -76,7 +76,7 @@ A scalable multi-tool platform providing utilities like JSON formatter, QR gener
 - Dynamic routing system
 - Performance optimized (Lighthouse focused)
 
-🔗 Live: https://your-live-link.com
+🔗 Live: https://webtoolkit-tau.vercel.app
 
 ---
 
